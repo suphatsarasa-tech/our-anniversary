@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Anniversary 💗</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Itim&family=Mali:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ==========================================
+     FLOATING HEARTS
+========================================== -->
+
+<div id="heartContainer"></div>
+
+
+<!-- ==========================================
+     MUSIC
+========================================== -->
+
+<audio id="bgMusic" loop>
+    <source src="music/our-song.mp3" type="audio/mpeg">
+</audio>
+
+<div id="musicPlayer">
+
+    <button id="musicButton">
+        🎵
+    </button>
+
+    <div class="musicInfo">
+
+        <span>NOW PLAYING</span>
+
+        <strong>
+            เพลงของเรา 💗
+        </strong>
+
+    </div>
+
+</div>
+
+
+<!-- ==========================================
+     LOGIN
+========================================== -->
+
+<section id="loginPage">
+
+    <div class="loginCard">
+
+        <div class="loginHeart">
+            💗
+        </div>
+
+        <div class="smallTitle">
+            A LITTLE SURPRISE
+        </div>
+
+        <h1>
+            Our Love Story
+        </h1>
+
+        <p>
+            มีบางอย่างอยากให้เธอเปิดดู 💕
+        </p>
+
+
+        <div class="passwordTitle">
+            🔐 ใส่รหัสของเรา
+        </div>
+
+
+        <!-- DISPLAY -->
+
+        <div id="pinDisplay">
+
+            <span class="pinDot"></span>
+            <span class="pinDot"></span>
+            <span class="pinDot"></span>
+            <span class="pinDot"></span>
+
+        </div>
+
+
+        <!-- NUMPAD -->
+
+        <div class="numPad">
+
+            <button class="numButton" data-number="1">1</button>
+            <button class="numButton" data-number="2">2</button>
+            <button class="numButton" data-number="3">3</button>
+
+            <button class="numButton" data-number="4">4</button>
+            <button class="numButton" data-number="5">5</button>
+            <button class="numButton" data-number="6">6</button>
+
+            <button class="numButton" data-number="7">7</button>
+            <button class="numButton" data-number="8">8</button>
+            <button class="numButton" data-number="9">9</button>
+
+            <button class="numButton emptyButton"></button>
+
+            <button class="numButton" data-number="0">0</button>
+
+            <button
+                class="numButton deleteButton"
+                id="deleteNumber"
+            >
+                ⌫
+            </button>
+
+        </div>
+
+
+        <div id="wrongPassword"></div>
+
+
+        <div class="loginHint">
+            กดตัวเลข 4 ตัวเพื่อเปิดเว็บ 💕
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     MAIN
+========================================== -->
+
+<main
+    id="mainContent"
+    class="hidden"
+>
+
+
+<!-- ==========================================
+     HERO
+========================================== -->
+
+<section class="hero section">
+
+    <div class="heroContent">
+
+        <div class="smallTitle">
+            HAPPY ANNIVERSARY
+        </div>
+
+        <h2>
+            2 YEARS
+            <span>2 MONTHS</span>
+        </h2>
+
+        <div class="bigHeart">
+            💗
+        </div>
+
+        <p class="heroText">
+
+            ขอบคุณที่เข้ามาเป็นความสุข
+            และเป็นคนพิเศษของกุ๊กไก่
+            ในทุก ๆ วันนะ
+
+        </p>
+
+
+        <!-- COUNTER -->
+
+        <div class="counter">
+
+            <div class="counterBox">
+
+                <strong id="days">
+                    0
+                </strong>
+
+                <span>
+                    วัน
+                </span>
+
+            </div>
+
+
+            <div class="counterBox">
+
+                <strong id="hours">
+                    00
+                </strong>
+
+                <span>
+                    ชั่วโมง
+                </span>
+
+            </div>
+
+
+            <div class="counterBox">
+
+                <strong id="minutes">
+                    00
+                </strong>
+
+                <span>
+                    นาที
+                </span>
+
+            </div>
+
+
+            <div class="counterBox">
+
+                <strong id="seconds">
+                    00
+                </strong>
+
+                <span>
+                    วินาที
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <p class="startDate">
+            ตั้งแต่วันที่ 26 มิถุนายน 2024 💕
+        </p>
+
+
+        <button
+            class="pinkButton"
+            onclick="scrollToSection('letterSection')"
+        >
+            เลื่อนลงไปดูจดหมาย 💌
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     LETTER
+========================================== -->
+
+<section
+    id="letterSection"
+    class="letterSection section"
+>
+
+    <div class="sectionTitle">
+
+        <div class="sectionEmoji">
+            💌
+        </div>
+
+        <h2>
+            จดหมายจากกุ๊กไก่
+        </h2>
+
+        <p>
+            มีอะไรบางอย่างอยากบอกเธอ...
+        </p>
+
+    </div>
+
+
+    <!-- ENVELOPE -->
+
+    <div
+        id="envelope"
+        class="envelope"
+    >
+
+        <div class="envelopeBack"></div>
+
+        <div class="letterPaper">
+
+            <div class="paperLine"></div>
+
+            <div class="insideLetter">
+
+                <span>
+                    ♥
+                </span>
+
+                <p>
+                    ถึงคนพิเศษของกุ๊กไก่
+                </p>
+
+                <small>
+                    มีบางอย่างอยากบอก...
+                </small>
+
+            </div>
+
+        </div>
+
+        <div class="envelopeFront"></div>
+
+        <div class="envelopeFlap"></div>
+
+        <div class="seal">
+            ♥
+        </div>
+
+    </div>
+
+
+    <p class="envelopeHint">
+        👆 กดที่ซองเพื่อเปิดจดหมาย
+    </p>
+
+</section>
+
+
+<!-- ==========================================
+     LETTER MODAL
+========================================== -->
+
+<div
+    id="letterModal"
+    class="modal"
+>
+
+    <div class="letterModalBox">
+
+        <button
+            class="closeButton"
+            id="closeLetter"
+        >
+            ×
+        </button>
+
+
+        <div class="realPaper">
+
+            <div class="paperDecoration">
+                ♡　♡　♡
+            </div>
+
+            <div class="letterIcon">
+                💌
+            </div>
+
+            <h2>
+                ถึงคนที่กุ๊กไก่รักที่สุด
+            </h2>
+
+
+            <div class="letterText">
+
+                <p>
+                    สุขสันต์วันครบรอบ 2 ปี 2 เดือนนะ 💗
+                </p>
+
+                <p>
+                    เผลอแป๊บเดียวเราก็เดินทาง
+                    มาด้วยกันตั้ง 2 ปี 2 เดือนแล้ว
+                    เวลาที่ผ่านมา มีทั้งวันที่เราหัวเราะ
+                    มีความสุข งอนกัน ทะเลาะกัน
+                    และมีวันที่เราเหนื่อยด้วยกัน
+                </p>
+
+                <p>
+                    แต่สิ่งหนึ่งที่กุ๊กไก่อยากขอบคุณที่สุด
+                    คือขอบคุณที่ยังอยู่ข้างกันเสมอ
+                    ขอบคุณสำหรับทุกความใส่ใจ
+                    ทุกคำพูด และทุกช่วงเวลาที่ทำให้กุ๊กไก่
+                    รู้สึกว่าตัวเองเป็นคนที่โชคดีมาก ๆ
+                </p>
+
+                <p>
+                    กุ๊กไก่อาจจะไม่ใช่แฟนที่สมบูรณ์แบบ
+                    บางครั้งอาจงอแง ดื้อ
+                    หรือทำให้เธอเหนื่อย
+                    แต่กุ๊กไก่อยากให้รู้ว่า
+                    ทุกวันที่มีเธออยู่ มันมีความหมายมากจริง ๆ
+                </p>
+
+                <p>
+                    ขอให้เรายังจับมือกันแบบนี้ไปอีกนาน ๆ
+                    มีเรื่องอะไรเราก็ค่อย ๆ ผ่านมันไปด้วยกัน
+                    และสร้างความทรงจำดี ๆ
+                    เพิ่มขึ้นอีกเยอะ ๆ เลยนะ
+                </p>
+
+                <p class="loveText">
+                    รักเธอที่สุดเลยนะ ❤️
+                </p>
+
+                <p class="signature">
+                    จากกุ๊กไก่ 🐥💕
+                </p>
+
+            </div>
+
+
+            <button
+                id="memoryButton"
+                class="pinkButton"
+            >
+                อ่านจบแล้ว ไปดูความทรงจำกันต่อ 💕
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ==========================================
+     MEMORY INTRO
+========================================== -->
+
+<section
+    id="memoryIntro"
+    class="memoryIntro section"
+>
+
+    <div class="memoryCard">
+
+        <div class="memoryEmoji">
+            📷
+        </div>
+
+        <div class="smallTitle">
+            OUR MEMORIES
+        </div>
+
+        <h2>
+            เรื่องราวของเรา
+        </h2>
+
+        <p>
+            ทุกช่วงเวลาที่เราได้ใช้ด้วยกัน
+            ล้วนกลายเป็นความทรงจำ
+            ที่กุ๊กไก่อยากเก็บไว้
+        </p>
+
+        <div class="heartLine">
+            ───── ♥ ─────
+        </div>
+
+        <button
+            class="pinkButton"
+            onclick="scrollToSection('video1')"
+        >
+            เริ่มดูความทรงจำ 🎬
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     VIDEO 1
+========================================== -->
+
+<section
+    id="video1"
+    class="videoSection section"
+>
+
+    <div class="videoContent">
+
+        <div class="videoNumber">
+            MEMORY 01
+        </div>
+
+        <h2>
+            จุดเริ่มต้นของเรื่องราวเรา 🎬
+        </h2>
+
+
+        <div class="videoFrame">
+
+            <video
+                class="memoryVideo"
+                muted
+                playsinline
+                preload="auto"
+                controls
+            >
+
+                <source
+                    src="videos/video1.mp4"
+                    type="video/mp4"
+                >
+
+            </video>
+
+        </div>
+
+
+        <p>
+            บางช่วงเวลาอาจผ่านไปแล้ว
+            แต่ความรู้สึกดี ๆ จะยังอยู่เสมอ 💗
+        </p>
+
+
+        <button
+            class="pinkButton"
+            onclick="scrollToSection('video2')"
+        >
+            ความทรงจำต่อไป →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     VIDEO 2
+========================================== -->
+
+<section
+    id="video2"
+    class="videoSection videoPink section"
+>
+
+    <div class="videoContent">
+
+        <div class="videoNumber">
+            MEMORY 02
+        </div>
+
+        <h2>
+            วันที่เราได้อยู่ด้วยกัน 🎬
+        </h2>
+
+
+        <div class="videoFrame">
+
+            <video
+                class="memoryVideo"
+                muted
+                playsinline
+                preload="auto"
+                controls
+            >
+
+                <source
+                    src="videos/video2.mp4"
+                    type="video/mp4"
+                >
+
+            </video>
+
+        </div>
+
+
+        <p>
+            ความสุขเล็ก ๆ
+            ที่เราได้สร้างขึ้นมาด้วยกัน 💕
+        </p>
+
+
+        <button
+            class="pinkButton"
+            onclick="scrollToSection('video3')"
+        >
+            ความทรงจำต่อไป →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     VIDEO 3
+========================================== -->
+
+<section
+    id="video3"
+    class="videoSection section"
+>
+
+    <div class="videoContent">
+
+        <div class="videoNumber">
+            MEMORY 03
+        </div>
+
+        <h2>
+            อีกหนึ่งวันที่อยากจำไว้ 🎬
+        </h2>
+
+
+        <div class="videoFrame">
+
+            <video
+                class="memoryVideo"
+                muted
+                playsinline
+                preload="auto"
+                controls
+            >
+
+                <source
+                    src="videos/video3.mp4"
+                    type="video/mp4"
+                >
+
+            </video>
+
+        </div>
+
+
+        <p>
+            ถ้าย้อนกลับไปได้
+            กุ๊กไก่ก็ยังอยากเลือกเธอเหมือนเดิม 💗
+        </p>
+
+
+        <button
+            class="pinkButton"
+            onclick="scrollToSection('video4')"
+        >
+            ความทรงจำต่อไป →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     VIDEO 4
+========================================== -->
+
+<section
+    id="video4"
+    class="videoSection videoPink section"
+>
+
+    <div class="videoContent">
+
+        <div class="videoNumber">
+            MEMORY 04
+        </div>
+
+        <h2>
+            และนี่คือเรื่องราวของเรา 🎬
+        </h2>
+
+
+        <div class="videoFrame">
+
+            <video
+                class="memoryVideo"
+                muted
+                playsinline
+                preload="auto"
+                controls
+            >
+
+                <source
+                    src="videos/video4.mp4"
+                    type="video/mp4"
+                >
+
+            </video>
+
+        </div>
+
+
+        <p>
+            ขอบคุณที่ทำให้ทุกวันธรรมดา
+            กลายเป็นวันที่พิเศษ 💗
+        </p>
+
+
+        <button
+            class="pinkButton"
+            onclick="scrollToSection('photosSection')"
+        >
+            ไปดูรูปของเรากันต่อ 📸
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     PHOTOS
+========================================== -->
+
+<section
+    id="photosSection"
+    class="photosSection section"
+>
+
+    <div class="sectionTitle">
+
+        <div class="sectionEmoji">
+            📸
+        </div>
+
+        <h2>
+            รูปภาพของเรา
+        </h2>
+
+        <p>
+            กดที่รูปเพื่อเปิดดูความทรงจำ 💗
+        </p>
+
+    </div>
+
+
+    <div class="photoGrid">
+
+
+        <div
+            class="polaroid rotateLeft"
+            data-image="images/photo1.jpg"
+            data-caption="วันแรก ๆ ที่เราได้เริ่มสร้างความทรงจำด้วยกัน 💗"
+        >
+
+            <div class="photoImage">
+
+                <img
+                    src="images/photo1.jpg"
+                    alt="Memory 1"
+                >
+
+            </div>
+
+            <div class="photoCaption">
+                Our Beginning ♡
+            </div>
+
+        </div>
+
+
+        <div
+            class="polaroid rotateRight"
+            data-image="images/photo2.jpg"
+            data-caption="รอยยิ้มของเธอที่กุ๊กไก่อยากเห็นไปอีกนาน ๆ 🥰"
+        >
+
+            <div class="photoImage">
+
+                <img
+                    src="images/photo2.jpg"
+                    alt="Memory 2"
+                >
+
+            </div>
+
+            <div class="photoCaption">
+                Your Smile ♡
+            </div>
+
+        </div>
+
+
+        <div
+            class="polaroid rotateSmall"
+            data-image="images/photo3.jpg"
+            data-caption="อีกหนึ่งวันที่ธรรมดา แต่พิเศษเพราะมีเธออยู่ข้าง ๆ 💕"
+        >
+
+            <div class="photoImage">
+
+                <img
+                    src="images/photo3.jpg"
+                    alt="Memory 3"
+                >
+
+            </div>
+
+            <div class="photoCaption">
+                With You ♡
+            </div>
+
+        </div>
+
+
+        <div
+            class="polaroid rotateRight"
+            data-image="images/photo4.jpg"
+            data-caption="ไม่ว่าจะผ่านไปกี่เดือนกี่ปี ความทรงจำนี้ก็ยังมีความหมายเสมอ 🌷"
+        >
+
+            <div class="photoImage">
+
+                <img
+                    src="images/photo4.jpg"
+                    alt="Memory 4"
+                >
+
+            </div>
+
+            <div class="photoCaption">
+                Sweet Moment ♡
+            </div>
+
+        </div>
+
+
+        <div
+            class="polaroid rotateLeft"
+            data-image="images/photo5.jpg"
+            data-caption="รูปนี้ทำให้กุ๊กไก่นึกถึงวันที่เราได้มีความสุขด้วยกัน 💗"
+        >
+
+            <div class="photoImage">
+
+                <img
+                    src="images/photo5.jpg"
+                    alt="Memory 5"
+                >
+
+            </div>
+
+            <div class="photoCaption">
+                Happy Day ♡
+            </div>
+
+        </div>
+
+
+        <div
+            class="polaroid rotateSmall"
+            data-image="images/photo6.jpg"
+            data-caption="รูปสุดท้ายของวันนี้ แต่ไม่ใช่ความทรงจำสุดท้ายของเรา ❤️"
+        >
+
+            <div class="photoImage">
+
+                <img
+                    src="images/photo6.jpg"
+                    alt="Memory 6"
+                >
+
+            </div>
+
+            <div class="photoCaption">
+                Forever ♡
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="finalMessage">
+
+        <div class="finalHeart">
+            💗
+        </div>
+
+        <h2>
+            ขอบคุณที่อยู่ด้วยกันนะ
+        </h2>
+
+        <p>
+            2 ปี 2 เดือนแล้ว
+            และกุ๊กไก่อยากมีเธออยู่ในทุก ๆ ปีต่อจากนี้เลย
+        </p>
+
+        <div class="forever">
+            Forever & Always ♡
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- ==========================================
+     PHOTO MODAL
+========================================== -->
+
+<div
+    id="photoModal"
+    class="modal"
+>
+
+    <div class="photoPopup">
+
+        <button
+            id="closePhoto"
+            class="closeButton"
+        >
+            ×
+        </button>
+
+
+        <img
+            id="popupImage"
+            src=""
+            alt="Memory"
+        >
+
+
+        <div class="popupCaption">
+
+            💗
+
+            <span id="popupText"></span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
